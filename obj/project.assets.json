@@ -1,7 +1,7 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
-    "net8.0-windows10.0.22621": {
+    "net8.0-windows10.0.22621.0": {
       "AssimpNet/4.1.0": {
         "type": "package",
         "dependencies": {
@@ -5692,7 +5692,7 @@
     }
   },
   "projectFileDependencyGroups": {
-    "net8.0-windows10.0.22621": [
+    "net8.0-windows10.0.22621.0": [
       "AssimpNet >= 4.1.0",
       "CommunityToolkit.Mvvm >= 8.4.0",
       "HDF.PInvoke.1.10 >= 1.10.612",
@@ -5707,7 +5707,8 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\mcgui\\.nuget\\packages\\": {}
+    "C:\\Users\\mcgui\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
@@ -5718,8 +5719,12 @@
       "packagesPath": "C:\\Users\\mcgui\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\mcgui\\Documents\\ParticleSimProject\\EFieldSimulation\\obj\\",
       "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
       "configFilePaths": [
         "C:\\Users\\mcgui\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -5727,11 +5732,11 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
-        "net8.0-windows10.0.22621": {
+        "net8.0-windows10.0.22621.0": {
+          "framework": "net8.0-windows10.0.22621",
           "targetAlias": "net8.0-windows10.0.22621.0",
           "projectReferences": {}
         }
@@ -5745,10 +5750,12 @@
         "enableAudit": "true",
         "auditLevel": "low",
         "auditMode": "direct"
-      }
+      },
+      "SdkAnalysisLevel": "10.0.300"
     },
     "frameworks": {
-      "net8.0-windows10.0.22621": {
+      "net8.0-windows10.0.22621.0": {
+        "framework": "net8.0-windows10.0.22621",
         "targetAlias": "net8.0-windows10.0.22621.0",
         "dependencies": {
           "AssimpNet": {
@@ -5809,22 +5816,38 @@
         "warn": true,
         "downloadDependencies": [
           {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[8.0.28, 8.0.28]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Host.win-x64",
+            "version": "[8.0.28, 8.0.28]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[8.0.28, 8.0.28]"
+          },
+          {
             "name": "Microsoft.Windows.SDK.NET.Ref",
             "version": "[10.0.22621.53, 10.0.22621.53]"
+          },
+          {
+            "name": "Microsoft.WindowsDesktop.App.Ref",
+            "version": "[8.0.28, 8.0.28]"
           }
         ],
         "frameworkReferences": {
           "Microsoft.NETCore.App": {
             "privateAssets": "all"
           },
-          "Microsoft.Windows.SDK.NET.Ref": {
+          "Microsoft.Windows.SDK.NET.Ref.Windows": {
             "privateAssets": "all"
           },
           "Microsoft.WindowsDesktop.App.WPF": {
             "privateAssets": "none"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.301/PortableRuntimeIdentifierGraph.json"
       }
     }
   },
@@ -5833,10 +5856,10 @@
       "code": "NU1603",
       "level": "Warning",
       "warningLevel": 1,
-      "message": "EFieldSimulation depends on OxyPlot.Wpf (>= 2.1.4) but OxyPlot.Wpf 2.1.4 was not found. An approximate best match of OxyPlot.Wpf 2.2.0 was resolved.",
+      "message": "EFieldSimulation depends on OxyPlot.Wpf (>= 2.1.4) but OxyPlot.Wpf 2.1.4 was not found. OxyPlot.Wpf 2.2.0 was resolved instead.",
       "libraryId": "OxyPlot.Wpf",
       "targetGraphs": [
-        "net8.0-windows10.0.22621"
+        "net8.0-windows10.0.22621.0"
       ]
     }
   ]

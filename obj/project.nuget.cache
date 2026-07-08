@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "lKiCDBwMi5c=",
+  "dgSpecHash": "58MQ4n4e7UM=",
   "success": true,
   "projectFilePath": "C:\\Users\\mcgui\\Documents\\ParticleSimProject\\EFieldSimulation\\EFieldSimulation.csproj",
   "expectedPackageFiles": [
@@ -103,17 +103,23 @@
     "C:\\Users\\mcgui\\.nuget\\packages\\system.xml.xdocument\\4.3.0\\system.xml.xdocument.4.3.0.nupkg.sha512",
     "C:\\Users\\mcgui\\.nuget\\packages\\tetgen.silverhorn\\1.5.2\\tetgen.silverhorn.1.5.2.nupkg.sha512",
     "C:\\Users\\mcgui\\.nuget\\packages\\writeablebitmapex\\1.6.11\\writeablebitmapex.1.6.11.nupkg.sha512",
-    "C:\\Users\\mcgui\\.nuget\\packages\\microsoft.windows.sdk.net.ref\\10.0.22621.53\\microsoft.windows.sdk.net.ref.10.0.22621.53.nupkg.sha512"
+    "C:\\Users\\mcgui\\.nuget\\packages\\microsoft.windows.sdk.net.ref\\10.0.22621.53\\microsoft.windows.sdk.net.ref.10.0.22621.53.nupkg.sha512",
+    "C:\\Users\\mcgui\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.28\\microsoft.windowsdesktop.app.ref.8.0.28.nupkg.sha512",
+    "C:\\Users\\mcgui\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.28\\microsoft.netcore.app.ref.8.0.28.nupkg.sha512",
+    "C:\\Users\\mcgui\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.28\\microsoft.aspnetcore.app.ref.8.0.28.nupkg.sha512",
+    "C:\\Users\\mcgui\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.28\\microsoft.netcore.app.host.win-x64.8.0.28.nupkg.sha512"
   ],
   "logs": [
     {
       "code": "NU1603",
       "level": "Warning",
+      "message": "EFieldSimulation depends on OxyPlot.Wpf (>= 2.1.4) but OxyPlot.Wpf 2.1.4 was not found. OxyPlot.Wpf 2.2.0 was resolved instead.",
+      "projectPath": "C:\\Users\\mcgui\\Documents\\ParticleSimProject\\EFieldSimulation\\EFieldSimulation.csproj",
       "warningLevel": 1,
-      "message": "EFieldSimulation depends on OxyPlot.Wpf (>= 2.1.4) but OxyPlot.Wpf 2.1.4 was not found. An approximate best match of OxyPlot.Wpf 2.2.0 was resolved.",
+      "filePath": "C:\\Users\\mcgui\\Documents\\ParticleSimProject\\EFieldSimulation\\EFieldSimulation.csproj",
       "libraryId": "OxyPlot.Wpf",
       "targetGraphs": [
-        "net8.0-windows10.0.22621"
+        "net8.0-windows10.0.22621.0"
       ]
     }
   ]

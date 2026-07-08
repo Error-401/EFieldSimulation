@@ -232,7 +232,7 @@ public static class VoltageSolver
                           $"Center=({p.CenterX},{p.CenterY},{p.CenterZ}), " +
                           $"RotX={entry.Transform.RotX}, RotY={entry.Transform.RotY}, RotZ={entry.Transform.RotZ}");
 
-        // bug
+        // bug?
         var shapeRot = BuildShapeLocalRotation(p, entry.Transform);
         var entryMat = entry.Transform.ToMatrix4x4();
 
