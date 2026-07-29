@@ -35,6 +35,11 @@ public static class VoltageSolver
             }
         }
 
+        // MATRIX/COORDINATE REVIEW: This call builds a world-space AABB by transforming
+        // every field entry's local bounds. The method is structurally correct for a
+        // genuinely local-space field. For a Coulomb-derived field whose grid was already
+        // generated in world space, a non-identity entry transform would be applied again;
+        // that can move/rotate the union (including its Z extent) a second time.
         var (unionMin, unionMax) = GetFieldUnionBounds(fieldEntries);
         Vector3 unionCenter = (unionMin + unionMax) * 0.5f;
         float unionDiag = Vector3.Distance(unionMin, unionMax);
@@ -65,6 +70,10 @@ public static class VoltageSolver
                 }
 
                 // Radial path p → ∞ for V
+                // COORDINATE REVIEW: This chooses the integration ray from the transformed
+                // field-union center through the world-space surface vertex. Any bad union
+                // transform therefore changes the ray direction and endpoint, potentially
+                // creating a Z-dependent voltage error even though no matrix is used here.
                 Vector3 dir = p - unionCenter;
                 float len = dir.Length();
                 if (len < 1e-9f) dir = Vector3.UnitX; else dir /= len;
@@ -139,6 +148,8 @@ public static class VoltageSolver
         if (steps < 2) steps = 2;
         if ((steps & 1) == 1) steps++;
 
+        // VECTOR CALCULATION: Divides the world-space integration segment into equal steps.
+        // This is coordinate-neutral as long as both endpoints use the same world frame.
         Vector3 dl = (b - a) / steps;
         float segLen = dl.Length();
         if (segLen < 1e-20f) return 0f;
@@ -149,6 +160,9 @@ public static class VoltageSolver
         {
             Vector3 p = a + dl * k;
             Vector3 e = SampleTotalField(fieldEntries, p);
+            // VECTOR CALCULATION: Projects the world-space electric-field vector onto the
+            // world-space path direction. A local/world rotation mismatch in SampleTotalField
+            // will directly produce the wrong component here, often visible on the Z axis.
             double f = Vector3.Dot(e, dir);
             int w = (k == 0 || k == steps) ? 1 : (k % 2 == 1 ? 4 : 2);
             sum += w * f;
@@ -171,6 +185,11 @@ public static class VoltageSolver
                 Console.WriteLine($"[SampleTotalField] WARNING: Coulomb field '{e.Name}' " +
                                   $"has rotation ({e.Transform.RotX}, {e.Transform.RotY}, {e.Transform.RotZ})");
             }
+            // MATRIX/COORDINATE REVIEW: SampleEntry performs WorldToLocal with the inverse
+            // entry matrix, samples the field, then rotates the field vector back to world.
+            // This is correct for local-space field data. If a Coulomb grid and its vectors
+            // are already world-space, retaining the source transform here double-transforms
+            // both the sample position and vector; rotations mixing Y/Z are prime suspects.
             total += FieldSuperposition.SampleEntry(e, worldPos);
         }
         return total;
@@ -191,6 +210,12 @@ public static class VoltageSolver
                 return;
             }
             var (fmin, fmax) = e.Field.GetBounds();
+            // MATRIX CALCULATION: Builds local-to-world as RotX * RotY * RotZ * Translation
+            // under System.Numerics' row-vector convention. This matches TransformState's
+            // sampling helpers, so the multiplication order is internally consistent.
+            // BUG RISK: apply only when fmin/fmax describe local-space field coordinates.
+            // CoulombSolver creates its grid in world space, so a carried-over non-identity
+            // transform would incorrectly rotate/translate these bounds again, including Z.
             var mat = e.Transform.ToMatrix4x4();
             Vector3 emin = new(float.MaxValue), emax = new(float.MinValue);
             Span<Vector3> c = stackalloc Vector3[8];
@@ -200,6 +225,9 @@ public static class VoltageSolver
             c[6] = new(fmin.X, fmax.Y, fmax.Z); c[7] = new(fmax.X, fmax.Y, fmax.Z);
             for (int i = 0; i < 8; i++)
             {
+                // MATRIX APPLICATION: Transforms each of all eight AABB corners. Using all
+                // eight is necessary and correct for rotations; transforming only min/max
+                // would fail when an axis (especially Z) rotates into another axis.
                 var tp = Vector3.Transform(c[i], mat);
                 emin = Vector3.Min(emin, tp);
                 emax = Vector3.Max(emax, tp);
@@ -233,15 +261,35 @@ public static class VoltageSolver
                           $"RotX={entry.Transform.RotX}, RotY={entry.Transform.RotY}, RotZ={entry.Transform.RotZ}");
 
         // bug?
+        // MATRIX CALCULATION: Rotates tessellated vertices about ShapeParams.Center.
+        // ShapeLibrary says its output already includes the CenterX/Y/Z offset, so choosing
+        // that point as the pivot is appropriate for the displayed/voltage surface.
         var shapeRot = BuildShapeLocalRotation(p, entry.Transform);
+
+        // MATRIX CALCULATION / LIKELY BUG CLUE: This normal entry matrix rotates about the
+        // origin and then translates, but it is never used. The code below instead rotates
+        // the voltage surface about ShapeParams.Center. Other paths (notably CoulombSolver)
+        // transform charge-particle positions with ToMatrix4x4(), i.e. about the origin.
+        // When Center is nonzero and rotation mixes axes, charge and surface positions can
+        // diverge most visibly in Z. The unused variable strongly suggests an unfinished
+        // or inconsistent transform choice; it also causes a compiler warning.
         var entryMat = entry.Transform.ToMatrix4x4();
 
+        // MATRIX CALCULATION: Creates only the entry translation, deliberately excluding
+        // rotation because shapeRot already contains the entry's Euler rotation.
         var translationOnly = Matrix4x4.CreateTranslation(
             entry.Transform.X, entry.Transform.Y, entry.Transform.Z);
+
+        // MATRIX MULTIPLICATION: With System.Numerics row vectors, local points undergo
+        // shapeRot first and translationOnly second. This order is correct for "rotate
+        // around shape center, then move the entry"; it does not match entryMat's
+        // "rotate around origin, then move" when ShapeParams.Center is nonzero.
         var full = shapeRot * translationOnly;
 
         var world = new Vector3[local.Count];
         for (int i = 0; i < local.Count; i++)
+            // MATRIX APPLICATION: Converts each tessellated point to world space using the
+            // composite above. This is the exact point later used for field/voltage sampling.
             world[i] = Vector3.Transform(local[i], full);
 
         // DIAGNOSTIC: Print AABB of world verts after full transform  
@@ -273,12 +321,20 @@ public static class VoltageSolver
     private static Matrix4x4 BuildShapeLocalRotation(ArbitraryShapeParams p, TransformState transform)
     {
         // Use rotation from TransformState, not ShapeParams
+        // MATRIX INPUT CALCULATION: Converts Euler angles from degrees to radians for
+        // System.Numerics. No axis swap occurs here: RotX, RotY, and RotZ remain X/Y/Z.
         float rx = transform.RotX * MathF.PI / 180f;
         float ry = transform.RotY * MathF.PI / 180f;
         float rz = transform.RotZ * MathF.PI / 180f;
 
+        // MATRIX PIVOT: ShapeLibrary tessellation includes this center in every output
+        // vertex, so this is the world-within-entry point kept fixed during local rotation.
         var center = new Vector3((float)p.CenterX, (float)p.CenterY, (float)p.CenterZ);
 
+        // MATRIX CALCULATION: Row-vector order is translate pivot to origin, rotate X/Y/Z,
+        // then translate pivot back. The order matches TransformState's Euler order.
+        // The important mismatch is the pivot: TransformState.ToMatrix4x4 (used for charges)
+        // rotates about (0,0,0), while this rotates the voltage surface about p.Center.
         return Matrix4x4.CreateTranslation(-center)
              * Matrix4x4.CreateRotationX(rx)
              * Matrix4x4.CreateRotationY(ry)
