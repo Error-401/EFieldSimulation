@@ -127,7 +127,7 @@ public static class ProjectSerializer
             {
                 var blob = zip.GetEntry(dto.MeshBlob)
                     ?? throw new InvalidDataException($"Missing blob: {dto.MeshBlob}");
-                using var bs = blob.Open();
+                using var bs = new BufferedStream(blob.Open());//Buffer the ziparchive
                 se.Mesh = ReadMeshBlob(bs);
             }
 
@@ -135,7 +135,7 @@ public static class ProjectSerializer
             {
                 var blob = zip.GetEntry(dto.FieldBlob)
                     ?? throw new InvalidDataException($"Missing blob: {dto.FieldBlob}");
-                using var bs = blob.Open();
+                using var bs = new BufferedStream(blob.Open());
                 se.Field = ReadFieldBlob(bs);
                 se.FieldAccessor = se.Field.BuildStructuredAccessor();
             }
@@ -497,6 +497,8 @@ public sealed class ProjectManifest
     public double TetChargeDensity { get; set; } = 1e15;
     public int TetFieldGridDensity { get; set; } = 96;
     public bool IsTetInnerPositive { get; set; } = true;
+    public int TetChargeInputMode { get; set; }
+    public double TetSurfaceFieldStrength { get; set; }
     public int CoulombGridDensity { get; set; } = 96;
 
     // Pathline parameters
