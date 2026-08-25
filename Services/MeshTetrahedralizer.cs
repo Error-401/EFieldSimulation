@@ -8,6 +8,7 @@ namespace EFieldSimulation.Services;
 public static class MeshTetrahedralizer
 {
     private const double Ke = 8.9875517923e9;
+    private const double Km = 1e-7; // μ0 / 4π
     private const double E_CHARGE = 1.602176634e-19;
     private const float FieldPadding = 1.75f;//1.15
 
@@ -27,15 +28,18 @@ public static class MeshTetrahedralizer
     /// Tetrahedralizes a mesh and computes the Coulomb E-field.
     /// Returns both the field data and diagnostic statistics.
     /// </summary>
-    public static (ElectricFieldData field, TetStatistics stats) Tetrahedralize(
+    public static (ElectricFieldData displayField, MagneticFieldData? magneticField, TetStatistics stats) Tetrahedralize(
         MeshData mesh, double chargeDensityPerCm3, double maxVolCm3,
-        int fieldGrid, bool innerIsPositive, float softeningAlpha = 0.5f,
+        int fieldGrid, bool innerIsPositive, bool calculateMagnetic = false,
+        float softeningAlpha = 0.5f,
         IProgress<double>? progress = null,
         IComputeBackend? backend = null)
     {
         backend ??= ComputeBackend.Default;
 
-        double rhoSI = Math.Abs(chargeDensityPerCm3) * E_CHARGE * 1e6;
+        double rhoSI = calculateMagnetic
+            ? Math.Abs(chargeDensityPerCm3) * 1e6
+            : Math.Abs(chargeDensityPerCm3) * E_CHARGE * 1e6;
 
         double maxVolM3 = maxVolCm3 * 1e-6;
         float hf = (float)Math.Pow(6.0 * maxVolM3, 1.0 / 3.0);
@@ -68,8 +72,9 @@ public static class MeshTetrahedralizer
         Console.WriteLine($"  Vertices        : {mesh.Vertices.Length:N0}");
         Console.WriteLine($"  Triangles       : {mesh.TriangleIndices.Length / 3:N0}");
         Console.WriteLine($"  Bounds          : ({bMin.X:G5},{bMin.Y:G5},{bMin.Z:G5}) → ({bMax.X:G5},{bMax.Y:G5},{bMax.Z:G5})");
-        Console.WriteLine($"  Charge density  : {chargeDensityPerCm3:E3} charges/cm³");
-        Console.WriteLine($"  ρ (SI)          : {rhoSI:E3} C/m³");
+        Console.WriteLine($"  Field mode      : {(calculateMagnetic ? "MAGNETIC" : "ELECTRIC")}");
+        Console.WriteLine($"  Source density  : {chargeDensityPerCm3:E3}/cm³");
+        Console.WriteLine($"  ρ (SI)          : {rhoSI:E3} {(calculateMagnetic ? "A/m²" : "C/m³")}");
         Console.WriteLine($"  Inner is        : {(innerIsPositive ? "POSITIVE" : "NEGATIVE")}");
         Console.WriteLine($"  Max tet volume  : {maxVolCm3:E3} cm³");
         Console.WriteLine($"  Cell size       : {hf:E3} m  ({hf * 1000:F4} mm)");
@@ -181,7 +186,10 @@ public static class MeshTetrahedralizer
         double posQ = 0, negQ = 0;
         for (int i = 0; i < nTets; i++)
         {
-            charges[i] = (float)(tetVol * rhoSI * chargeSign[i]);
+            double sourceStrength = tetVol * rhoSI * chargeSign[i];
+            // The shared backend applies Ke. Scale magnetic-pole strength so
+            // its result uses μ0/4π while retaining the optimized CPU/GPU path.
+            charges[i] = (float)(sourceStrength * (calculateMagnetic ? Km / Ke : 1.0));
             if (charges[i] > 0) posQ += charges[i]; else negQ += charges[i];
         }
         double netQ = posQ + negQ;
@@ -250,9 +258,11 @@ public static class MeshTetrahedralizer
         }
 
         Console.WriteLine($"  Time            : {computeTime:F2} s");
-        Console.WriteLine($"  |E| min         : {eMagMin:E3} V/m");
-        Console.WriteLine($"  |E| max         : {eMagMax:E3} V/m");
-        Console.WriteLine($"  |E| mean        : {eMagSum / gTotal:E3} V/m");
+        string fieldSymbol = calculateMagnetic ? "B" : "E";
+        string fieldUnit = calculateMagnetic ? "T" : "V/m";
+        Console.WriteLine($"  |{fieldSymbol}| min         : {eMagMin:E3} {fieldUnit}");
+        Console.WriteLine($"  |{fieldSymbol}| max         : {eMagMax:E3} {fieldUnit}");
+        Console.WriteLine($"  |{fieldSymbol}| mean        : {eMagSum / gTotal:E3} {fieldUnit}");
         Console.WriteLine("════════════════════════════════════════");
 
         // ── After polarity flip, recount for stats ──
@@ -306,18 +316,33 @@ public static class MeshTetrahedralizer
             ChargeSignHistogram = histogram,
         };
 
-        var field = new ElectricFieldData
+        var gridPoints = gridSpec.GenerateGridPoints();
+        var fieldVectors = fldBuf.PackFieldVectors();
+        var description = $"Tet {(calculateMagnetic ? "B" : "E")}: {nTets:N0} tets, " +
+                          $"{chargeDensityPerCm3:E1}/cm³, " +
+                          $"{(dipoleMode ? "dipole" : "uniform")}, {gn}³ grid";
+
+        MagneticFieldData? magneticField = calculateMagnetic ? new MagneticFieldData
         {
-            GridPoints = gridSpec.GenerateGridPoints(),
-            FieldVectors = fldBuf.PackFieldVectors(),
+            GridPoints = gridPoints,
+            FieldVectors = fieldVectors,
+            GridBounds = gridSpec.ToBoundsArray(),
+            GridShape = gridSpec.ToShapeArray(),
+            SourceDensity = rhoSI,
+            Description = description
+        } : null;
+
+        var field = calculateMagnetic ? magneticField!.AsDisplayField() : new ElectricFieldData
+        {
+            GridPoints = gridPoints,
+            FieldVectors = fieldVectors,
             GridBounds = gridSpec.ToBoundsArray(),
             GridShape = gridSpec.ToShapeArray(),
             ChargeDensity = rhoSI,
-            Description = $"Tet: {nTets:N0} tets, {chargeDensityPerCm3:E1}/cm³, " +
-                          $"{(dipoleMode ? "dipole" : "uniform")}, {gn}³ grid"
+            Description = description
         };
 
-        return (field, stats);
+        return (field, magneticField, stats);
     }
 
     // ═════════════════════════════════════════════════════════

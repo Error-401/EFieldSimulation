@@ -33,6 +33,7 @@ public sealed class SceneEntry : INotifyPropertyChanged
     // ── Optional payloads (any combination) ──────────────────
     public MeshData? Mesh { get; set; }
     public ElectricFieldData? Field { get; set; }
+    public MagneticFieldData? MagneticField { get; set; }
     public StructuredGridAccessor? FieldAccessor { get; set; }
     public ArbitraryShapeParams? ShapeParams { get; set; }
     /// <summary>Most recent voltage evaluation on this surface (post-process).</summary>
@@ -60,7 +61,8 @@ public sealed class SceneEntry : INotifyPropertyChanged
         {
             var parts = new List<string>();
             if (Mesh != null) parts.Add("Mesh");
-            if (Field != null) parts.Add("E-Field");
+            if (MagneticField != null) parts.Add("B-Field");
+            else if (Field != null) parts.Add("E-Field");
             if (ShapeParams != null)
                 parts.Add(Kind == SceneEntryKind.VoltageSurface ? "V-Surface" : "Volume");
             if (Particles != null) parts.Add($"{Particles.Count} particles");

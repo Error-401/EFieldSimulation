@@ -1,0 +1,807 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\viewmodels\\sceneobjectviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:viewmodels\\sceneobjectviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\efieldsimulation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:efieldsimulation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\services\\meshtetrahedralizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:services\\meshtetrahedralizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\helpers\\interpolationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:helpers\\interpolationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\models\\probedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:models\\probedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\models\\electricfielddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:models\\electricfielddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\models\\arbitraryshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:models\\arbitraryshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\services\\voltagesolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:services\\voltagesolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\app.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:app.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\services\\projectserializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:services\\projectserializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\services\\fieldsuperposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:services\\fieldsuperposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\models\\transformstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:models\\transformstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\models\\shapedefinitions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:models\\shapedefinitions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\compute\\icomputebackend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:compute\\icomputebackend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\services\\coulombsolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:services\\coulombsolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\models\\shapelibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:models\\shapelibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\models\\sceneobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:models\\sceneobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\models\\proberesult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:models\\proberesult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\models\\sceneentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:models\\sceneentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\models\\probedefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:models\\probedefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\models\\particlecloud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:models\\particlecloud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\models\\meshdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:models\\meshdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\helpers\\mathhelpers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:helpers\\mathhelpers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\converters\\counttobarwidthconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:converters\\counttobarwidthconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\compute\\sourcebuffer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:compute\\sourcebuffer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\compute\\gpucomputebackend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:compute\\gpucomputebackend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\compute\\fieldbuffer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:compute\\fieldbuffer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\compute\\coulombkernels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:compute\\coulombkernels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\converters\\booltovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:converters\\booltovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\rendering\\meshrenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:rendering\\meshrenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\viewmodels\\transformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:viewmodels\\transformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\services\\shapegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:services\\shapegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\compute\\gridspec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:compute\\gridspec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\services\\pathlinesolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:services\\pathlinesolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\services\\meshimporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:services\\meshimporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\services\\zerofieldfinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:services\\zerofieldfinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\rendering\\particlerenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:rendering\\particlerenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\services\\hdf5fieldwriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:services\\hdf5fieldwriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\services\\fieldexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:services\\fieldexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\services\\particlepopulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:services\\particlepopulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\rendering\\voltagesurfacerenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:rendering\\voltagesurfacerenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\rendering\\proberenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:rendering\\proberenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\services\\probesolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:services\\probesolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|c:\\users\\etaw2\\onedrive\\desktop\\megneon\\efieldsimulation\\models\\tetstatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22D694B6-0AA2-42A4-8E8F-F1152E91046E}|EFieldSimulation.csproj|solutionrelative:models\\tetstatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SceneObjectViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\ViewModels\\SceneObjectViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\SceneObjectViewModel.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\ViewModels\\SceneObjectViewModel.cs",
+              "RelativeToolTip": "ViewModels\\SceneObjectViewModel.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowAYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProbeDto.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\ProbeDto.cs",
+              "RelativeDocumentMoniker": "Models\\ProbeDto.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\ProbeDto.cs",
+              "RelativeToolTip": "Models\\ProbeDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EFieldSimulation.csproj",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\EFieldSimulation.csproj",
+              "RelativeDocumentMoniker": "EFieldSimulation.csproj",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\EFieldSimulation.csproj",
+              "RelativeToolTip": "EFieldSimulation.csproj",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-25T17:22:14.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProjectSerializer.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\ProjectSerializer.cs",
+              "RelativeDocumentMoniker": "Services\\ProjectSerializer.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\ProjectSerializer.cs",
+              "RelativeToolTip": "Services\\ProjectSerializer.cs",
+              "ViewState": "AQIAAGwAAAAAAAAAAAAMwHYAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ShapeLibrary.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\ShapeLibrary.cs",
+              "RelativeDocumentMoniker": "Models\\ShapeLibrary.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\ShapeLibrary.cs",
+              "RelativeToolTip": "Models\\ShapeLibrary.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAUwAsAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ProbeRenderer.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Rendering\\ProbeRenderer.cs",
+              "RelativeDocumentMoniker": "Rendering\\ProbeRenderer.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Rendering\\ProbeRenderer.cs",
+              "RelativeToolTip": "Rendering\\ProbeRenderer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ProbeSolver.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\ProbeSolver.cs",
+              "RelativeDocumentMoniker": "Services\\ProbeSolver.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\ProbeSolver.cs",
+              "RelativeToolTip": "Services\\ProbeSolver.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ProbeResult.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\ProbeResult.cs",
+              "RelativeDocumentMoniker": "Models\\ProbeResult.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\ProbeResult.cs",
+              "RelativeToolTip": "Models\\ProbeResult.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-08-25T17:22:14.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ShapeDefinitions.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\ShapeDefinitions.cs",
+              "RelativeDocumentMoniker": "Models\\ShapeDefinitions.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\ShapeDefinitions.cs",
+              "RelativeToolTip": "Models\\ShapeDefinitions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ProbeDefinition.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\ProbeDefinition.cs",
+              "RelativeDocumentMoniker": "Models\\ProbeDefinition.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\ProbeDefinition.cs",
+              "RelativeToolTip": "Models\\ProbeDefinition.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ArbitraryShape.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\ArbitraryShape.cs",
+              "RelativeDocumentMoniker": "Models\\ArbitraryShape.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\ArbitraryShape.cs",
+              "RelativeToolTip": "Models\\ArbitraryShape.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MeshTetrahedralizer.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\MeshTetrahedralizer.cs",
+              "RelativeDocumentMoniker": "Services\\MeshTetrahedralizer.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\MeshTetrahedralizer.cs",
+              "RelativeToolTip": "Services\\MeshTetrahedralizer.cs",
+              "ViewState": "AQIAAGoAAAAAAAAAAAArwG4AAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\BaseViewModel.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "ViewModels\\BaseViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:13.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "ViewModels\\MainViewModel.cs",
+              "ViewState": "AQIAAH0AAAAAAAAAAAAuwIYAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FieldSuperposition.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\FieldSuperposition.cs",
+              "RelativeDocumentMoniker": "Services\\FieldSuperposition.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\FieldSuperposition.cs",
+              "RelativeToolTip": "Services\\FieldSuperposition.cs",
+              "ViewState": "AQIAAM0AAAAAAAAAAAAowNIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "VoltageSolver.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\VoltageSolver.cs",
+              "RelativeDocumentMoniker": "Services\\VoltageSolver.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\VoltageSolver.cs",
+              "RelativeToolTip": "Services\\VoltageSolver.cs",
+              "ViewState": "AQIAAOQAAAAAAAAAAAAUwPAAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SceneEntry.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\SceneEntry.cs",
+              "RelativeDocumentMoniker": "Models\\SceneEntry.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\SceneEntry.cs",
+              "RelativeToolTip": "Models\\SceneEntry.cs",
+              "ViewState": "AQIAAEYAAAAAAAAAAAAMwBIAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "BoolToVisibilityConverter.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Converters\\BoolToVisibilityConverter.cs",
+              "RelativeDocumentMoniker": "Converters\\BoolToVisibilityConverter.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Converters\\BoolToVisibilityConverter.cs",
+              "RelativeToolTip": "Converters\\BoolToVisibilityConverter.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAABBwAkAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MeshData.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\MeshData.cs",
+              "RelativeDocumentMoniker": "Models\\MeshData.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\MeshData.cs",
+              "RelativeToolTip": "Models\\MeshData.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAIBZwCIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "GridSpec.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Compute\\GridSpec.cs",
+              "RelativeDocumentMoniker": "Compute\\GridSpec.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Compute\\GridSpec.cs",
+              "RelativeToolTip": "Compute\\GridSpec.cs",
+              "ViewState": "AQIAACIAAAAAAAAAAAAmwDIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "SourceBuffer.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Compute\\SourceBuffer.cs",
+              "RelativeDocumentMoniker": "Compute\\SourceBuffer.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Compute\\SourceBuffer.cs",
+              "RelativeToolTip": "Compute\\SourceBuffer.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAgwCAAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FieldBuffer.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Compute\\FieldBuffer.cs",
+              "RelativeDocumentMoniker": "Compute\\FieldBuffer.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Compute\\FieldBuffer.cs",
+              "RelativeToolTip": "Compute\\FieldBuffer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ElectricFieldData.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\ElectricFieldData.cs",
+              "RelativeDocumentMoniker": "Models\\ElectricFieldData.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\ElectricFieldData.cs",
+              "RelativeToolTip": "Models\\ElectricFieldData.cs",
+              "ViewState": "AQIAAHwAAAAAAAAAAAAuwI4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SceneObject.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\SceneObject.cs",
+              "RelativeDocumentMoniker": "Models\\SceneObject.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\SceneObject.cs",
+              "RelativeToolTip": "Models\\SceneObject.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAADgvwwAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "MathHelpers.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Helpers\\MathHelpers.cs",
+              "RelativeDocumentMoniker": "Helpers\\MathHelpers.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Helpers\\MathHelpers.cs",
+              "RelativeToolTip": "Helpers\\MathHelpers.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TransformState.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\TransformState.cs",
+              "RelativeDocumentMoniker": "Models\\TransformState.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\TransformState.cs",
+              "RelativeToolTip": "Models\\TransformState.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAIwCYAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CoulombSolver.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\CoulombSolver.cs",
+              "RelativeDocumentMoniker": "Services\\CoulombSolver.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\CoulombSolver.cs",
+              "RelativeToolTip": "Services\\CoulombSolver.cs",
+              "ViewState": "AQIAADwAAAAAAAAAAAAuwE4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IComputeBackend.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Compute\\IComputeBackend.cs",
+              "RelativeDocumentMoniker": "Compute\\IComputeBackend.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Compute\\IComputeBackend.cs",
+              "RelativeToolTip": "Compute\\IComputeBackend.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "GpuComputeBackend.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Compute\\GpuComputeBackend.cs",
+              "RelativeDocumentMoniker": "Compute\\GpuComputeBackend.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Compute\\GpuComputeBackend.cs",
+              "RelativeToolTip": "Compute\\GpuComputeBackend.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAIBJwO0BAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CoulombKernels.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Compute\\CoulombKernels.cs",
+              "RelativeDocumentMoniker": "Compute\\CoulombKernels.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Compute\\CoulombKernels.cs",
+              "RelativeToolTip": "Compute\\CoulombKernels.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAH0AAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "ViewState": "AQIAACEAAAAAAAAAAAAkwCwAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-08-25T17:22:14.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ShapeGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\ShapeGenerator.cs",
+              "RelativeDocumentMoniker": "Services\\ShapeGenerator.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\ShapeGenerator.cs",
+              "RelativeToolTip": "Services\\ShapeGenerator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ParticleRenderer.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Rendering\\ParticleRenderer.cs",
+              "RelativeDocumentMoniker": "Rendering\\ParticleRenderer.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Rendering\\ParticleRenderer.cs",
+              "RelativeToolTip": "Rendering\\ParticleRenderer.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAAwBQAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ParticlePopulator.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\ParticlePopulator.cs",
+              "RelativeDocumentMoniker": "Services\\ParticlePopulator.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\ParticlePopulator.cs",
+              "RelativeToolTip": "Services\\ParticlePopulator.cs",
+              "ViewState": "AQIAAJkAAAAAAAAAAAAYwAIBAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PathlineSolver.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\PathlineSolver.cs",
+              "RelativeDocumentMoniker": "Services\\PathlineSolver.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\PathlineSolver.cs",
+              "RelativeToolTip": "Services\\PathlineSolver.cs",
+              "ViewState": "AQIAAHMAAAAAAAAAAAAowK4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "TransformViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\ViewModels\\TransformViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\TransformViewModel.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\ViewModels\\TransformViewModel.cs",
+              "RelativeToolTip": "ViewModels\\TransformViewModel.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAIBZwEgAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "VoltageSurfaceRenderer.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Rendering\\VoltageSurfaceRenderer.cs",
+              "RelativeDocumentMoniker": "Rendering\\VoltageSurfaceRenderer.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Rendering\\VoltageSurfaceRenderer.cs",
+              "RelativeToolTip": "Rendering\\VoltageSurfaceRenderer.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAuwCUAAABGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Hdf5FieldWriter.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\Hdf5FieldWriter.cs",
+              "RelativeDocumentMoniker": "Services\\Hdf5FieldWriter.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\Hdf5FieldWriter.cs",
+              "RelativeToolTip": "Services\\Hdf5FieldWriter.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAIBZwE0AAABAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ParticleCloud.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\ParticleCloud.cs",
+              "RelativeDocumentMoniker": "Models\\ParticleCloud.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\ParticleCloud.cs",
+              "RelativeToolTip": "Models\\ParticleCloud.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ZeroFieldFinder.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\ZeroFieldFinder.cs",
+              "RelativeDocumentMoniker": "Services\\ZeroFieldFinder.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\ZeroFieldFinder.cs",
+              "RelativeToolTip": "Services\\ZeroFieldFinder.cs",
+              "ViewState": "AQIAAPEAAAAAAAAAAAAWwPkAAABRAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "MeshImporter.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\MeshImporter.cs",
+              "RelativeDocumentMoniker": "Services\\MeshImporter.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\MeshImporter.cs",
+              "RelativeToolTip": "Services\\MeshImporter.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACsBAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "FieldExporter.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\FieldExporter.cs",
+              "RelativeDocumentMoniker": "Services\\FieldExporter.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Services\\FieldExporter.cs",
+              "RelativeToolTip": "Services\\FieldExporter.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAIBZwB4AAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "MeshRenderer.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Rendering\\MeshRenderer.cs",
+              "RelativeDocumentMoniker": "Rendering\\MeshRenderer.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Rendering\\MeshRenderer.cs",
+              "RelativeToolTip": "Rendering\\MeshRenderer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAIBZwA4AAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CountToBarWidthConverter.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Converters\\CountToBarWidthConverter.cs",
+              "RelativeDocumentMoniker": "Converters\\CountToBarWidthConverter.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Converters\\CountToBarWidthConverter.cs",
+              "RelativeToolTip": "Converters\\CountToBarWidthConverter.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAuwCAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "TetStatistics.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\TetStatistics.cs",
+              "RelativeDocumentMoniker": "Models\\TetStatistics.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Models\\TetStatistics.cs",
+              "RelativeToolTip": "Models\\TetStatistics.cs",
+              "ViewState": "AQIAADoAAAAAAAAAAAA4wAkAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAIBJwA4AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InterpolationHelper.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Helpers\\InterpolationHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\InterpolationHelper.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\Helpers\\InterpolationHelper.cs",
+              "RelativeToolTip": "Helpers\\InterpolationHelper.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAIBJwA0AAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Users\\etaw2\\OneDrive\\Desktop\\Megneon\\EFieldSimulation\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T17:22:14.428Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -172,6 +172,29 @@ public sealed class MainViewModel : BaseViewModel
         get => _balanceChargeVolumes;
         set => SetProperty(ref _balanceChargeVolumes, value);
     }
+    private bool _isTetMagnetic;
+    public bool IsTetMagnetic
+    {
+        get => _isTetMagnetic;
+        set
+        {
+            if (!SetProperty(ref _isTetMagnetic, value)) return;
+            if (value)
+                TetChargeInputMode = ChargeInputMode.VolumeDensity;
+            OnPropertyChanged(nameof(IsTetElectric));
+            OnPropertyChanged(nameof(TetFieldKindLabel));
+            OnPropertyChanged(nameof(TetDensityLabel));
+        }
+    }
+    public bool IsTetElectric
+    {
+        get => !_isTetMagnetic;
+        set { if (value) IsTetMagnetic = false; }
+    }
+    public string TetFieldKindLabel => _isTetMagnetic ? "Magnetic field" : "Electric field";
+    public string TetDensityLabel => _isTetMagnetic
+        ? "Magnetic source density (A·m/cm³):"
+        : "Charge density (charges/cm³):";
     // ── Transform (retargetable) ─────────────────────────────
     public TransformViewModel MovableTransform { get; }
     private readonly TransformState _defaultTransformState = new();
@@ -1333,17 +1356,20 @@ public sealed class MainViewModel : BaseViewModel
         var density = effectiveDensity;
         var fGrid = _tetFieldGridDensity;
         var innerPos = _isTetInnerPositive;
+        var calculateMagnetic = _isTetMagnetic;
         var progress = new Progress<double>(p => PopulateProgress = p * 100);
         var entry = _selectedEntry;
         var softAlpha = _tetSofteningAlpha;
 
         try
         {
-            var (field, stats) = await Task.Run(() =>
+            var (field, magneticField, stats) = await Task.Run(() =>
                 MeshTetrahedralizer.Tetrahedralize(
-                    meshData, density, maxVol, fGrid, innerPos, softAlpha, progress));
+                    meshData, density, maxVol, fGrid, innerPos, calculateMagnetic,
+                    softAlpha, progress));
 
             entry.Field = field;
+            entry.MagneticField = magneticField;
             entry.FieldAccessor = field.BuildStructuredAccessor();
             entry.TetStats = stats;
             entry.NotifyContentChanged();
@@ -1400,6 +1426,7 @@ public sealed class MainViewModel : BaseViewModel
         {
             var field = Hdf5FieldLoader.Load(path);
             _selectedEntry.Field = field;
+            _selectedEntry.MagneticField = null;
             _selectedEntry.FieldAccessor = field.BuildStructuredAccessor();
             _selectedEntry.NotifyContentChanged();
             StatusText = $"Attached E-field ({field.PointCount} pts) to {_selectedEntry.Name}";
